@@ -617,6 +617,31 @@
     .ai-launch-btn:active { transform: scale(0.98); }
     .ai-note { margin-top: 8px; color: #788171; font-size: 10.5px; }
 
+    /* KHUNG MÃ QR AI GỌN ĐẸP */
+    .ai-qr-box {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed #CBD7C4;
+    }
+
+    .ai-qr-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--olive-dark);
+      margin-bottom: 8px;
+    }
+
+    .ai-qr-img {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+      border-radius: 14px;
+      border: 1px solid var(--border-leaf);
+      background: #fff;
+    }
+
     .ai-benefits, .ai-howto-card {
       background: var(--card-bg);
       border: 1px solid var(--border-leaf);
@@ -758,7 +783,6 @@
       </div>
 
       <div class="cards-grid-2">
-        <!-- Thẻ 1: Bảng giá 3 gói -->
         <div class="feature-tile accent-tile" onclick="showView('view-goi')">
           <div class="tile-badge" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -772,7 +796,6 @@
           <p>Khởi đầu, Set quà tặng &amp; Gói Kỹ năng sống</p>
         </div>
 
-        <!-- Thẻ 2: Nguyên tắc NVC -->
         <div class="feature-tile" onclick="showView('view-nvc')">
           <div class="tile-badge" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -786,7 +809,6 @@
           <p>4 bước giao tiếp bất bạo động dễ thực hành</p>
         </div>
 
-        <!-- Thẻ 3: Hình ảnh sản phẩm -->
         <div class="feature-tile" onclick="showView('view-anh')">
           <div class="tile-badge" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -799,7 +821,6 @@
           <p>Sổ tay, hộp quà, thiệp NVC &amp; hỗ trợ AI</p>
         </div>
 
-        <!-- Thẻ 4: Trợ lý AI Family Bridge (hình robot AI) -->
         <div class="feature-tile ai-feature-tile" onclick="showView('view-ai')">
           <div class="tile-badge robot-badge" aria-hidden="true">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -931,6 +952,11 @@
             Mở Trợ lý AI Family Bridge <span aria-hidden="true">↗</span>
           </a>
           <div class="ai-note">Trợ lý AI sẽ mở trong một tab mới để bạn thuận tiện trải nghiệm.</div>
+
+          <div class="ai-qr-box">
+            <div class="ai-qr-label">Hoặc quét mã QR để truy cập nhanh AI Family Bridge</div>
+            <img src="qrai.jpg" alt="Mã QR kết nối Trợ lý AI Family Bridge" class="ai-qr-img" />
+          </div>
         </div>
 
         <div class="ai-benefits">
@@ -952,7 +978,7 @@
         <div class="ai-howto-card">
           <h3>Cách kết nối</h3>
           <ol>
-            <li>Chạm nút <strong>“Mở Trợ lý AI Family Bridge”</strong>.</li>
+            <li>Chạm nút <strong>“Mở Trợ lý AI Family Bridge”</strong> hoặc quét mã QR.</li>
             <li>Chia sẻ tình huống hoặc điều bạn đang băn khoăn.</li>
             <li>Trao đổi với AI và tham khảo những gợi ý thực hành phù hợp.</li>
           </ol>
